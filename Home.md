@@ -3,9 +3,9 @@
 Here I will guide you into creating a DLC and adding into this program, wich will generate a readdcont folder for you.
 
 ## Requisites
-* A modded PSVita (guide avaible [here](https://vita.hacks.guide/))
+* A modded PSVita (guide available [here](https://vita.hacks.guide/))
 * Taiko no Tatsujin V Version and any DLC from it
-* RePatch plugin (avaible [here](https://github.com/dots-tb/rePatch-reDux0))
+* RePatch plugin (available [here](https://github.com/dots-tb/rePatch-reDux0))
 
 ## Steps
 1. [Getting a DLC Template and files needed](https://github.com/despairoharmony/TaikoVDLCBuilder/wiki/Step-1:-Getting-a-DLC-Template-and-files-needed)
