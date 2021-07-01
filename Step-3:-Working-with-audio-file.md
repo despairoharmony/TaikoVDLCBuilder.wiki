@@ -28,12 +28,12 @@ Now a list with the song inside the container will appear, click with the right 
 
 ![Step 3-5](https://github.com/despairoharmony/TaikoVDLCBuilder/blob/main/TaikoVDLCBuilder/Resource/step3-5.png)
 
-Select the .wav file you got from Step 1. He will make the conversion and ask you to replace the file, say yes
+Select the .wav file you got from Step 1. The program will make the conversion and ask you to replace the file, say yes
 
-Now we are going to save out new .nus3bank
+Now we are going to save our new .nus3bank
 
 ![Step 3-6](https://github.com/despairoharmony/TaikoVDLCBuilder/blob/main/TaikoVDLCBuilder/Resource/step3-6.png)
 
-Save in the same place you foundo the .nus3bank container in the DLC folder, and rename it to DSONG_[SONGID].nus3bank
+Save in the same place you found the .nus3bank container in the DLC folder, and rename it to DSONG_[SONGID].nus3bank
 
 ![Step 3-7](https://github.com/despairoharmony/TaikoVDLCBuilder/blob/main/TaikoVDLCBuilder/Resource/step3-7.png)
