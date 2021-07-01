@@ -8,7 +8,7 @@ Here I will guide you into creating a DLC and adding into this program, wich wil
 * RePatch plugin (avaible [here](https://github.com/dots-tb/rePatch-reDux0))
 
 ## Steps
-1. Getting a DLC Template and files needed
+1. [Getting a DLC Template and files needed](https://github.com/despairoharmony/TaikoVDLCBuilder/wiki/Step-1:-Getting-a-DLC-Template-and-files-needed)
 2. Working with fumen
 3. Working with audio file
 4. Working with title textures
