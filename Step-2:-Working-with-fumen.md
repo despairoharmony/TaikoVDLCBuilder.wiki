@@ -2,7 +2,7 @@
 * An LZ11 compressor (you can use [wwPacker](https://gbatemp.net/download/wwpacker.36649/))
 
 ## Compressing the fumen files
-PS: This step is not necessary for fumen extracted from 3DS version
+PS: This step is not necessary for fumen extracted from 3DS games (and with Rhythmic Adventure too)
 
 Now we are going to use the fumen files (.bin) that we got in Step 1. We need to compress all of them in order to make it work on V Version. Luckly LZ11 compression is compatible and it's easier to work with.
 
