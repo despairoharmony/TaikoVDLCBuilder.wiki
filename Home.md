@@ -11,6 +11,6 @@ Here I will guide you into creating a DLC and adding into this program, wich wil
 1. [Getting a DLC Template and files needed](https://github.com/despairoharmony/TaikoVDLCBuilder/wiki/Step-1:-Getting-a-DLC-Template-and-files-needed)
 2. [Working with fumen](https://github.com/despairoharmony/TaikoVDLCBuilder/wiki/Step-2:-Working-with-fumen)
 3. [Working with audio file](https://github.com/despairoharmony/TaikoVDLCBuilder/wiki/Step-3:-Working-with-audio-file)
-4. [Working with title textures] (https://github.com/despairoharmony/TaikoVDLCBuilder/wiki/Step-4:-Working-with-title-textures)
+4. [Working with title textures](https://github.com/despairoharmony/TaikoVDLCBuilder/wiki/Step-4:-Working-with-title-textures)
 5. Working with SongInfo.dat and MusicInfo.dat
 6. Adding the song into the DLC Builder
