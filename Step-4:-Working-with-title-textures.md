@@ -14,13 +14,13 @@ Now we open "songtitle" folder:
 
 ![Step 4-2](https://github.com/despairoharmony/TaikoVDLCBuilder/blob/main/TaikoVDLCBuilder/Resource/step4-1.png)
 
-There we'll find the textures (.txp) animations (.anm) for the title
+There we'll find the textures (.txp) and the animations (.anm) of the song
 
 ![Step 4-3](https://github.com/despairoharmony/TaikoVDLCBuilder/blob/main/TaikoVDLCBuilder/Resource/step4-2.png)
 
 ## Exporting and Importing with taikotools
 
-Place taikotools somewherw in your PC, then copy the textures (.txp) files to the same folder.
+Place taikotools somewhere in your PC, then copy the textures (.txp) files to the same folder.
 
 Now run the following command to extract each texture (or drag and drop them):
 
@@ -32,12 +32,12 @@ After finishing your edits, head back to taikotools folder and run the following
 
 > psvita-txptool.exe c [texture-folder] [texture].txp
 
-Now cpoy and paste back into "songtitle" folder
+Now copy and paste back into "songtitle" folder
 ## Hex editing the animation files
 
 ![Step 4-3](https://github.com/despairoharmony/TaikoVDLCBuilder/blob/main/TaikoVDLCBuilder/Resource/step4-2.png)
 
-Now back into "songtitle" folder, we must edit the animation (.anm) files, so open it with a hex exitor.
+Now back into "songtitle" folder, we must edit the animation (.anm) files, so open it with a hex editor.
 
 ![Step 4-4](https://github.com/despairoharmony/TaikoVDLCBuilder/blob/main/TaikoVDLCBuilder/Resource/step4-3.png)
 
