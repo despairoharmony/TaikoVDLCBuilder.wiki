@@ -57,6 +57,9 @@ Also if you are curious how dificulties is sorted, here are some definitions:
 |[songid]_h.bin|Hard / Muzukashii|
 |[songid]_m.bin|Extreme / Oni|
 |[songid]\_x.bin or ex\_[songid]_m.bin|Extreme Ura / Ura Oni|
+
+If your song has Ura difficulty and has this name template: "[songid]\_x.bin", you must rename with this template: "ex\_[songid]_m.bin"
+
 ### Audio file
 In most games, audio sources are located under "sound" folder, and they inside a .nus3bank container (or .nub in Wii and 3rd Gen Arcade cases, and .naac in 3ds cases)
 
