@@ -8,7 +8,7 @@
 First let's extract NUS3BANK-EditorAT9 somewhere in your computer and open it
 (Don't forget to put at9tool.exe into exeLib folder)
 
-Now we are going to open the nus3bank container located at our DLC folder:
+Now we are going to open the .nus3bank container located at our DLC folder:
 
 ![Step 3-1](https://github.com/despairoharmony/TaikoVDLCBuilder/blob/main/TaikoVDLCBuilder/Resource/step3-1.png)
 
@@ -20,11 +20,11 @@ Open "sound" folder:
 
 ![Step 3-3](https://github.com/despairoharmony/TaikoVDLCBuilder/blob/main/TaikoVDLCBuilder/Resource/step3-3.png)
 
-Open "song" folder, and then open the ;nus3bank file:
+Open "song" folder, and then open the .nus3bank file:
 
 ![Step 3-4](https://github.com/despairoharmony/TaikoVDLCBuilder/blob/main/TaikoVDLCBuilder/Resource/step3-4.png)
 
-Now a list with the song inside the container will appear, click with the right button and click on replace
+Now a list with the song inside the container will appear, click with the right button at the song and click on replace
 
 ![Step 3-5](https://github.com/despairoharmony/TaikoVDLCBuilder/blob/main/TaikoVDLCBuilder/Resource/step3-5.png)
 
