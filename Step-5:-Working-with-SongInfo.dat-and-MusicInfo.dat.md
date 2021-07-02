@@ -9,8 +9,8 @@ There is 2 files that define the data of the sound to be played, they are locate
 DLCFOLDER\_data\system\
  
 I'll give the adress to modify in each file, their sizes and what they mean
- 
-- SongInfo.dat
+
+### SongInfo.dat
 
 0x2C -> Shin-uti scoring in easy (kantan) mode (Size: 4 bytes in LE)
 
@@ -61,14 +61,15 @@ From adress 0x50 and beyond replace the following patterns with the [SONGID]
 
 - [SONGID] for 3 times after DSONG
  
-- MusicInfo.dat
+### MusicInfo.dat
 
 0x14 - Time that sound will play at select screen (in miliseconds; size: 4 bytes in LE)
 
 0x20 - DSONG_[SONGID]
  
 Remember: If the song has Ura, use as a base a song that contains Ura, and follow those steps at SongInfo.dat
-- SongInfo.dat (for Ura Songs only)
+
+### SongInfo.dat (for Ura Songs only)
 
 0x2C -> Shin-uti scoring in easy (kantan) mode (Size: 4 bytes in LE)
 
