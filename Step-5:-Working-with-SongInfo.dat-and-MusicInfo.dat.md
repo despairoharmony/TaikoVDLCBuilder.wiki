@@ -25,17 +25,11 @@ I'll give the adress to modify in each file, their sizes and what they mean
 0x40 -> Song Category (Size: 1 Byte)
 
 	00 - JPOP
-
 	01 - Vocaloid
-
 	02 - Variety
-
 	03 - Namco Original
-
 	04 - Game Music
-
 	05 - Classic
-
 	06 - Anime
 
 0x44 -> Branch Easy (00 for false, 01 for true; Size: 1 byte)
@@ -84,17 +78,11 @@ Remember: If the song has Ura, use as a base a song that contains Ura, and follo
 0x40 -> Song Category (Size: 1 Byte)
 
 	00 - JPOP
-
 	01 - Vocaloid
-
 	02 - Variety
-
 	03 - Namco Original
-
 	04 - Game Music
-
 	05 - Classic
-
 	06 - Anime
 
 0x44 -> Branch Easy (00 for false, 01 for true; Size: 1 byte)
