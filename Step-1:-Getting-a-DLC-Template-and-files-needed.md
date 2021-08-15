@@ -1,7 +1,7 @@
 ## What do you need:
 * A Decrypted DLC dump from Taiko no Tatsujin V Version (to decrypt a DLC, see [this](https://github.com/TheRadziu/NoNpDRM-modding/wiki#obtaining-decrypted-game-assets-from-nonpdrm-rips-through-vitashell-decryption-on-console))
 * If you are going to import songs from other Taiko games: You need to have the decrypted games files first.
-* If you are going to add a custom song from a TJA: You may need a TJA -> Fumen converter (download [here](https://cdn.discordapp.com/attachments/859878630422609972/859953592463130694/converter.zip), join the [discord](https://discord.gg/HFm37aA5zr) for more info)
+* If you are going to add a custom song from a TJA: You may need a TJA -> Fumen converter (download [here](https://cdn.discordapp.com/attachments/859878630422609972/859953592463130694/converter.zip), join the [discord](https://discord.gg/HFm37aA5zr) for more info | or use [Okku](https://www.teampapafox.org/projects/okku3ds.html))
 * Fumen endianess converter (needs python, available [here](https://pastebin.com/bNBQdeii))
 * vgmstream (available [here](https://github.com/vgmstream/vgmstream))
 
